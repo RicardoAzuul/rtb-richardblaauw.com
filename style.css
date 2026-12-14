@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+main { max-width: 40rem; margin: 0 auto; }
+h1 { font-size: 2rem; line-height: 1.2; margin-top: 0; }
+h2 { font-size: 1.4rem; margin-top: 2.5rem; }
+a { color: inherit; }
+img { max-width: 100%; height: auto; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+.date { opacity: .7; margin-top: -.5rem; }
+.back { margin-bottom: 2rem; }
+.archive { list-style: none; padding: 0; }
+.archive li { display: flex; gap: 1rem; margin: .4rem 0; }
+.archive time { flex: 0 0 8.5rem; opacity: .7; }
