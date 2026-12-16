@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<p class="back"><a href="{{ '/' | relative_url }}#archive">← {{ site.title }}</a></p>
+<article>
+<h1>{{ page.title | escape }}</h1>
+<p class="date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+{{ content }}
+</article>

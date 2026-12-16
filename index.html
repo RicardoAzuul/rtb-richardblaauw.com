@@ -1,36 +1,12 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Richard Blaauw</title>
-<meta name="description" content="Personal website of Richard Blaauw.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<main>
+---
+layout: default
+---
 <h1>Richard Blaauw</h1>
 <p>I'm a writer from the Netherlands who writes in English. I have an MA in English Literature, and I've dabbled in amateur acting, drumming and electronic music production. Whenever I write, I am at peace.</p>
-<p><a href="https://github.com/RicardoAzuul">GitHub</a></p>
+<p><a href="https://github.com/RicardoAzuul">GitHub</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
 
-<h2 id="archive">Writing, 2011–2015</h2>
-<p>Poems, haiku and short stories from my old blog. Most are in English; a few are in Dutch.</p>
+<h2 id="archive">Writing</h2>
+<p>Mostly in English, some in Dutch.</p>
 <ul class="archive">
-<li><time datetime="2015-08-21">21 August 2015</time><a href="2015/08/21/lieve-wim/" lang="nl">Lieve Wim</a></li>
-<li><time datetime="2014-04-29">29 April 2014</time><a href="2014/04/29/eyes-a-short-story/">Eyes: A Short Story</a></li>
-<li><time datetime="2014-03-11">11 March 2014</time><a href="2014/03/11/tom/">Tom</a></li>
-<li><time datetime="2013-11-11">11 November 2013</time><a href="2013/11/11/stop-relying-on-willpower/">Stop relying on willpower</a></li>
-<li><time datetime="2013-05-06">6 May 2013</time><a href="2013/05/06/alcohol-abuse/">Alcohol abuse</a></li>
-<li><time datetime="2013-02-15">15 February 2013</time><a href="2013/02/15/haiku-2/">Haiku</a></li>
-<li><time datetime="2012-12-17">17 December 2012</time><a href="2012/12/17/haiku/">Haiku</a></li>
-<li><time datetime="2012-02-23">23 February 2012</time><a href="2012/02/23/126/">Haiku</a></li>
-<li><time datetime="2012-01-26">26 January 2012</time><a href="2012/01/26/she-sighs/">She sighs</a></li>
-<li><time datetime="2012-01-08">8 January 2012</time><a href="2012/01/08/but-he-was-just-here/">But, he was just here.</a></li>
-<li><time datetime="2011-10-14">14 October 2011</time><a href="2011/10/14/spare-parts/">Spare Parts</a></li>
-<li><time datetime="2011-05-19">19 May 2011</time><a href="2011/05/19/poem/">Poem</a></li>
-<li><time datetime="2011-04-02">2 April 2011</time><a href="2011/04/02/cowtippin/">Cowtippin</a></li>
-<li><time datetime="2011-03-22">22 March 2011</time><a href="2011/03/22/la-margarita/">La Margarita</a></li>
-</ul>
-</main>
-</body>
-</html>
+{% for post in site.posts %}<li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %B %Y' }}</time><a href="{{ post.url | relative_url }}"{% if post.lang == 'nl' %} lang="nl"{% endif %}>{{ post.title | escape }}</a></li>
+{% endfor %}</ul>

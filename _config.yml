@@ -1,0 +1,29 @@
+title: Richard Blaauw
+description: Personal website of Richard Blaauw.
+url: https://www.richardblaauw.com
+timezone: Europe/Amsterdam
+
+# No GitHub Pages default theme: the layouts and style.css in this repo are the whole design.
+theme: null
+
+# Keep the exact URLs of the old WordPress site: /2012/02/23/126/
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+# Files in this repo that should not be published as part of the site.
+exclude:
+  - AGENTS.md
+  - GLOSSARY.md
+  - docs
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
